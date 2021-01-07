@@ -1,0 +1,15 @@
+# Feature Table
+> "1" means the horizontally corresponding function has the vertical corresponding feature.
+
+| Funtional Modules | Functions                | Weight | BackendRelated | DataComputation | Notification | Appearance | Preference | InformationTransmission | DataStorage | Search | Timeliness | FunctionExtension | SoftwareDevelopment | HotKey |
+|-------------------|--------------------------|--------|----------------|-----------------|--------------|------------|------------|-------------------------|-------------|--------|------------|-------------------|---------------------|--------|
+| Cargo             | View details for cargo   | 186.7% | 1              |                 |              |            |            | 1                       |             | 1      | 1          |                   |                     |        |
+| Cargo             | Book cargo               | 90.3%  | 1              |                 |              |            |            | 1                       | 1           |        |            |                   |                     |        |
+| Cargo             | Change cargo destination | 78.0%  | 1              |                 |              |            | 1          | 1                       | 1           |        |            |                   |                     |        |
+| Cargo             | List all cargos          | 186.7% | 1              |                 |              |            |            | 1                       |             | 1      | 1          |                   |                     |        |
+| Tracking          | View tracking            | 186.7% | 1              |                 |              |            |            | 1                       |             | 1      | 1          |                   |                     |        |
+| Location          | Create location          | 182.3% | 1              |                 |              |            |            | 1                       | 1           |        | 1          |                   |                     |        |
+| Voyage            | Create voyage            | 182.3% | 1              |                 |              |            |            | 1                       | 1           |        | 1          |                   |                     |        |
+| Voyage            | Add CarriderMovement     | 182.3% | 1              |                 |              |            |            | 1                       | 1           |        | 1          |                   |                     |        |
+| Delivery          | Update cargo location    | 182.3% | 1              |                 |              |            |            | 1                       | 1           |        | 1          |                   |                     |        |
+| Interface         | Present information      | 0%     |                |                 |              |            |            |                         |             |        |            |                   |                     |        |
