@@ -61,7 +61,7 @@
 | Type        | Data                                                               |
 | Weight      | 81.5%                                                              |
 
-## Hybird
+## Hybrid
 
 ### TimeRelated
 
