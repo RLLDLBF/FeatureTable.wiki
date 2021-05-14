@@ -1,3 +1,4 @@
+- [Feature Models](https://github.com/RLLDLBF/FeatureTable/wiki/Feature-Models)
+- [New Feature Table of Cargo Tracking System](https://github.com/RLLDLBF/FeatureTable/wiki/New-Feature-Table-of-Cargo-Tracking-System)
 - [Feature Cards](https://github.com/RLLDLBF/FeatureTable/wiki/Feature-Cards)
 - [Feature Table of Cargo Tracking System](https://github.com/RLLDLBF/FeatureTable/wiki/Feature-Table-of-Cargo-Tracking-System)
-- [New Feature Table of Cargo Tracking System](https://github.com/RLLDLBF/FeatureTable/wiki/New-Feature-Table-of-Cargo-Tracking-System)
