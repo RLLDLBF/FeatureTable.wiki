@@ -37,6 +37,7 @@
     - Yes: 100%*Weight
     - No: 0%*Weight
     - Optional: 50%*Weight
+
 ![Preference](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/Preference.png)
 
 ### Search
