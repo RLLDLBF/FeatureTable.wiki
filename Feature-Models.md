@@ -54,7 +54,7 @@
 ![Plugin](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/Plugin.png)
 
 ### SoftwareDevelopment
-100%
+- Weight: 100%
 
 ![SoftwareDevelopment](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/SoftwareDevelopment.png)
 
