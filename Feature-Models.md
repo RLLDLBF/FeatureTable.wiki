@@ -70,6 +70,5 @@
 # Consistency and Availability
 ### C&A
 - Description: According to the CAP theorem, we should decide whether this function needs to satisfy consistency or availability.
-- Weight: NULL
 
 ![C&A](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/C%26A.png)
