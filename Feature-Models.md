@@ -69,6 +69,6 @@
 
 # Consistency and Availability
 ### C&A
-- Description: According to the CAP theorem, we should decide whether this function needs to satisfy consistency or availability.
+- Description: According to the CAP theorem, we should decide whether this function needs to satisfy consistency or availability. Consistency includes operation consistency and data consistency.
 
 ![C&A](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/C%26A.png)
