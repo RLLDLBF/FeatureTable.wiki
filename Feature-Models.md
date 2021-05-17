@@ -36,6 +36,7 @@
 ![Notification](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/Notification.png)
 
 ### Preference
+- Description: This feature represents user preference, such as language and fronts settings. We need to judge whether the `Preference` needs to satisfy consistency.
 - Weight: 53.6%
   - Consistency:
     - Yes: 100%*Weight
