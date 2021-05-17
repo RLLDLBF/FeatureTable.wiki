@@ -5,13 +5,14 @@
 
 ## Controller
 ### BackendRelated
-- Description: 
+- Description: Functions with this feature are related to the backend, such as transferring data between the backend. `Get` and `Post` are the two backend-related methods.
 - Weight: Precondition
 
 ![BackendRelated](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/BackendRelated.png)
 
 ## DAO
 ### DataStorage
+- Description: Functions with this feature include local or cloud storage of data. Only the functions that store data in the cloud database are considered suitable for microservice.
 - Weight: 
   - Cloud.Database: 81.5%
 
