@@ -57,7 +57,7 @@
 
 | DataStorage |                                                                    |
 |-------------|--------------------------------------------------------------------|
-| Description | Features with this feature include local or cloud storage of data. |
+| Description | Functions with this feature include local or cloud storage of data. |
 | Type        | Data                                                               |
 | Weight      | 81.5%                                                              |
 
