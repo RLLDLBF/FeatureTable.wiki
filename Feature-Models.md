@@ -46,11 +46,13 @@
 ![Preference](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/Preference.png)
 
 ### Search
+- Description: This feature refers to information retrieval. We need to determine the search engine and database (SearchEngine/SearchDatabase).
 - Weight: 83.3%
 
 ![Search](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/Search.png)
 
 ### Plugin
+- Description: Functions with this feature can add new functions to the system, such as Extensions in Chrome Web Store. We need to judge whether the `Plugin` needs to satisfy consistency.
 - Weight: 100%
   - Consistency:
     - Yes: 100%*Weight
@@ -60,10 +62,13 @@
 ![Plugin](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/Plugin.png)
 
 ### SoftwareDevelopment
+- Description: Functions with this feature are related to software development, such as program running and debugging. We need to determine its IDE.
 - Weight: 100%
 
 ![SoftwareDevelopment](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/SoftwareDevelopment.png)
 
 # Consistency and Availability
 ### C&A
+- Description: According to the CAP theorem, we should decide whether this function needs to satisfy consistency or availability.
+
 ![C&A](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/C%26A.png)
