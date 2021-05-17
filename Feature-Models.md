@@ -20,6 +20,7 @@
 
 ## Service
 ### DataComputation
+- Description: Functions with this feature are related to the computation of data, such as image rotation (calculation of pixel data), audio clips, etc. We should judge whether this function is time-consuming and space-consuming. Each contributes 50% to the correlation weight.
 - Weight: 
   - Time: 50%
   - Space: 50%
@@ -29,6 +30,7 @@
 # Service Type
 
 ### Notification
+- Description: This feature refers to the feedback displayed in the form of pop-up windows, banners, etc. We need to determine the specific type of notification.
 - Weight: 50%
 
 ![Notification](https://github.com/RLLDLBF/FeatureTable/blob/main/FeatureModels/Notification.png)
